@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Manpower Release & Extension Planner" />
+<a href="Manpower_Release_Extension_Planner_Preview.png"><img src="Manpower_Release_Extension_Planner_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ On large projects release and extension dates change every week. When the same p
 
 A macro-enabled Excel planner with a master list, instant search and a one-click UPDATE button that writes changes back, logs them and refreshes the dashboard.
 
-<p align="center"><img src="Manpower_Release_Extension_Planner_Preview.png" width="100%" alt="Manpower Release & Extension Planner preview" /></p>
 
 ## 📦 What's Inside
 
