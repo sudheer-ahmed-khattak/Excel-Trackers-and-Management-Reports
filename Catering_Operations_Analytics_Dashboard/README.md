@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Catering Operations Analytics Dashboard" />
+<a href="Catering_Operations_Analytics_Dashboard_Preview.png"><img src="Catering_Operations_Analytics_Dashboard_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Catering is one of the largest camp costs. Management needed to see meal volumes
 
 A Power BI dashboard that tracks monthly catering cost, meal amounts, camp-wise distribution and cost trends with executive KPI cards.
 
-<p align="center"><img src="Catering_Operations_Analytics_Dashboard_Preview.png" width="100%" alt="Catering Operations Analytics Dashboard preview" /></p>
 
 ## 📦 What's Inside
 
