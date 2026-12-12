@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Executive Water Consumption Analytics" />
+<a href="Executive_Water_Consumption_Analytics_Dashboard_Preview.png"><img src="Executive_Water_Consumption_Analytics_Dashboard_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Water deliveries were recorded on paper delivery notes. Management could not see
 
 A Power BI dashboard on a delivery-note dataset that reports litres received, trip count, cost, active vehicles and contractor / supplier performance by location and project.
 
-<p align="center"><img src="Executive_Water_Consumption_Analytics_Dashboard_Preview.png" width="100%" alt="Executive Water Consumption Analytics preview" /></p>
 
 ## 📦 What's Inside
 
