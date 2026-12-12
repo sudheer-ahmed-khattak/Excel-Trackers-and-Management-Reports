@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Rental Workforce Operations Dashboard" />
+<a href="Rental_Workforce_Operations_Dashboard_Preview.png"><img src="Rental_Workforce_Operations_Dashboard_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Rental and direct-hire manpower changes daily. Without one view, transfers go un
 
 A Power BI dashboard backed by an Excel workforce master that tracks active, released and transferred staff by category, department, location, company and reporting manager.
 
-<p align="center"><img src="Rental_Workforce_Operations_Dashboard_Preview.png" width="100%" alt="Rental Workforce Operations Dashboard preview" /></p>
 
 ## 📦 What's Inside
 
