@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Executive Operations Workforce KPI Dashboard" />
+<a href="Executive_Operations_Workforce_KPI_Dashboard_Preview.png"><img src="Executive_Operations_Workforce_KPI_Dashboard_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ With thousands of people across several sites, management could not see attendan
 
 An interactive Power BI dashboard on a structured Excel dataset that tracks attendance, absence, overtime hours, approval status and cost, with slicers for month, department and site.
 
-<p align="center"><img src="Executive_Operations_Workforce_KPI_Dashboard_Preview.png" width="100%" alt="Executive Operations Workforce KPI Dashboard preview" /></p>
 
 ## 📦 What's Inside
 
