@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Executive Project Operations Control Center" />
+<a href="Executive_Project_Operations_Control_Center_Preview.png"><img src="Executive_Project_Operations_Control_Center_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Leadership was chasing five different reports to answer one question: are we on 
 
 A single Excel control center that rolls actions, workforce, procurement and KPI targets into one executive view – with past-due items, departmental exposure and KPI status flagged automatically.
 
-<p align="center"><img src="Executive_Project_Operations_Control_Center_Preview.png" width="100%" alt="Executive Project Operations Control Center preview" /></p>
 
 ## 📦 What's Inside
 
