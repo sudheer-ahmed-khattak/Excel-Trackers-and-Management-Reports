@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Executive Office Approval Workflows" />
+<a href="preview.png"><img src="preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ PRs, IPCs, contracts and client letters each follow a different route, owner and
 
 An 11-slide process playbook that maps four approval workflows step by step, defines who approves what at each value band, and shows turnaround performance and the fixes for common delays.
 
-<p align="center"><img src="preview.png" width="100%" alt="Executive Office Approval Workflows preview" /></p>
 
 ## 📦 What's Inside
 
