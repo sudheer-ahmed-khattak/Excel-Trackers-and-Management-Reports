@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Visitor & Site Access Management" />
+<a href="Visitor_Site_Access_SQL_Preview.png"><img src="Visitor_Site_Access_SQL_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Security and HSE need to know, every day, who is on site, whose card is expiring
 
 A SQLite database of nine linked tables covering companies, people, inductions, HSE training, access cards, zone permissions, PPE and visits – with 20 compliance and management queries.
 
-<p align="center"><img src="Visitor_Site_Access_SQL_Preview.png" width="100%" alt="Visitor & Site Access Management preview" /></p>
 
 ## 📦 What's Inside
 
