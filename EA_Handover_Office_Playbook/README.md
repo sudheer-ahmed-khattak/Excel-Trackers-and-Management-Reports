@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="EA Handover & Office Playbook" />
+<a href="preview.png"><img src="preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ When an Executive Assistant changes, years of routines, contacts, filing logic a
 
 An 11-slide handover pack that captures the daily rhythm, weekly and monthly cycle, meeting discipline, filing rules, drivers and travel, contacts, access transfer and a formal sign-off – plus a 30-day takeover plan.
 
-<p align="center"><img src="preview.png" width="100%" alt="EA Handover & Office Playbook preview" /></p>
 
 ## 📦 What's Inside
 
