@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.png" width="100%" alt="Board Secretariat & Resolutions Register" />
+<a href="Board_Secretariat_Resolutions_Register_Preview.png"><img src="Board_Secretariat_Resolutions_Register_Preview.png" width="100%" alt="Project preview" /></a>
 
 <br>
 
@@ -24,7 +24,6 @@ Board work is unforgiving: papers must go out on time, every resolution needs a 
 
 A board secretariat workbook with a live dashboard: meeting calendar with automatic papers deadlines, a numbered resolutions register, circular resolutions tracked through DocuSign, an action log with overdue alerts and an attendance matrix.
 
-<p align="center"><img src="Board_Secretariat_Resolutions_Register_Preview.png" width="100%" alt="Board Secretariat & Resolutions Register preview" /></p>
 
 ## 📦 What's Inside
 
